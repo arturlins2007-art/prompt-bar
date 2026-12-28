@@ -2,5 +2,6 @@
   "name": "prompt-bar",
   "version": "0.1.0",
   "description": "One row above the prompt: context, 5h and 7d limits, prompt cache countdown, Master prompt and Clawd",
+  "license": "MIT",
   "types": "./types/index.d.ts"
 }

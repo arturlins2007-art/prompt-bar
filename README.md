@@ -42,3 +42,7 @@ Clawd has a scene for different kinds of work: carpentry, a printing press, swor
 - On the empty new-chat page nothing can move, so Clawd appears once the chat has started.
 - In the app's Projects, the main chat and cloud threads do not draw mods.
 - This is a fan-made mod, not an official one. Clawd is Anthropic's mascot.
+
+## License
+
+[MIT](LICENSE): use it, change it and share it, as long as the copyright notice stays in.
